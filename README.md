@@ -18,8 +18,9 @@ I'm training in the analyst stack — Excel, SQL, Python and Power BI — with a
 
 ## Published projects
 
-- **[Universal RCA Engine](https://github.com/sidaman25/rca-engine)** — root-cause analysis for business KPIs: detects KPI movement and ranks the segments that drove it, with human business context that must be validated against data before it can influence a recommendation. My own design, built with AI assistance, versioned openly from v0.1.
+- **[Universal RCA Engine](https://github.com/sidaman25/rca-engine)** — root-cause analysis for business KPIs: detects KPI movement and ranks the segments that drove it, with human business context that must be validated against data before it can influence a recommendation. My own design, built with AI assistance, versioned openly from v1 to v2.
 - **[LES Retail Sales Analysis](https://github.com/sidaman25/les-retail-sales-analysis)** — Excel end-to-end project on a simulated retail brief: star-schema data model, pivot reports and an interactive dashboard, with every headline number reconciled (₹1,29,524 revenue across 50 customers and 10 cities).
+- **[Walmart Customer Segmentation Analysis](https://github.com/sidaman25/walmart-customer-segmentation-analysis)** — Excel analysis of 550,068 transactions across 5,891 customers: exploratory analysis, Frequency–Monetary segmentation, customer profiling and correlation analysis. Champions are 47.17% of customers and generate 82.94% of revenue.
 - **[Business Problem Solving](https://github.com/sidaman25/business-problem-solving)** — MECE hypothesis trees for two healthcare-insurance problems (fraud detection and rising claim denials), showing structured problem framing before any data is touched.
 
 ## Skills
